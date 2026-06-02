@@ -1,0 +1,22 @@
+{
+  "name": "每日待办",
+  "appid": "",
+  "description": "一个简洁的待办事项小程序",
+  "versionName": "1.0.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "mp-weixin": {
+    "appid": "",
+    "setting": {
+      "urlCheck": false,
+      "es6": true,
+      "minified": true
+    },
+    "usingComponents": true,
+    "permission": {}
+  },
+  "mp-alipay": {
+    "usingComponents": true
+  },
+  "vueVersion": "3"
+}
